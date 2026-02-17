@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chúc Mừng Năm Mới - Bính Ngọ 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@400;600&family=Playfair+Display:ital,wght@1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Trang web chào mừng năm mới Bính Ngọ 2026 với lời chúc an khang thịnh vượng.">
+</head>
+
+<body>
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="animate-up">Chúc Mừng Năm Mới</h1>
+            <h2 class="animate-up delay-1">Bính Ngọ 2026</h2>
+            <p class="animate-up delay-2">An Khang Thịnh Vượng - Vạn Sự Như Ý</p>
+            <a href="#lucky-money" class="cta-button animate-up delay-3">Lì Xì Ngay</a>
+        </div>
+        <div class="scrolldown">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section">
+            <div class="container">
+                <div class="about-content">
+                    <h2 class="section-title">Về Năm Bính Ngọ</h2>
+                    <p class="section-text">
+                        Năm 2026 là năm Bính Ngọ, năm của những chú Ngựa kiên cường, mạnh mẽ và tự do.
+                        Tượng trưng cho sự bứt phá, năng lượng dồi dào và thành công rực rỡ.
+                        Cầu mong một năm mới tràn đầy sức sống, may mắn và hạnh phúc đến với mọi nhà.
+                    </p>
+                    <div class="decoration-container">
+                        <img src="assets/decoration.png" alt="Trang trí Tết" class="decoration-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="lucky-money" class="section dark-bg">
+            <div class="container">
+                <h2 class="section-title">Lì Xì Đầu Năm</h2>
+                <p class="section-subtitle">Quét mã để gửi lộc may mắn cho Binnie!</p>
+
+                <div class="qr-container">
+                    <div class="qr-frame">
+                        <!-- User Input Image -->
+                        <img src="assets/qr-code.png" alt="QR Code Lì Xì" class="qr-code">
+                        <div class="scan-effect"></div>
+                    </div>
+                    <div class="bank-info">
+                        <p>MB Bank</p>
+                        <p class="account-number" id="acc-num">8876900152002</p>
+                        <button class="copy-btn" onclick="copyToClipboard()">Sao chép số tài khoản</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Chúc Mừng Năm Mới. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
